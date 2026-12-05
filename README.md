@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://devarbaz.netlify.app/">
-    <img src="./assets/header.svg" width="100%" alt="Muhammad Arbaz Ishfaq, Full Stack Software Engineer. I make slow software fast. API response time cut from 320ms to under 200ms, outreach API throughput up 30%, Lighthouse score raised from 72 to 91." />
+    <img src="./header.svg" width="100%" alt="Muhammad Arbaz Ishfaq, Full Stack Software Engineer. I make slow software fast. API response time cut from 320ms to under ./header.svg 200ms, outreach API throughput up 30%, Lighthouse score raised from 72 to 91." />
   </a>
 </p>
 
